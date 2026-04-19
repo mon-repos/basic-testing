@@ -30,7 +30,7 @@ describe('throwError', () => {
 describe('throwCustomError', () => {
   test('should throw custom error', () => {
     // Write your test here
-    expect(() => throwCustomError).toThrow(MyAwesomeError);
+    expect(() => throwCustomError()).toThrow(MyAwesomeError);
   });
 });
 
