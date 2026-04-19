@@ -94,7 +94,9 @@ describe('BankAccount', () => {
     const accountTwo = getBankAccount(1000);
 
     jest.spyOn(accountTwo, 'fetchBalance').mockResolvedValue(50);
+
     await accountTwo.synchronizeBalance();
+
     expect(accountTwo.getBalance()).toBe(50);
   });
 
